@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>پولادتأمین | تأمین تجهیزات صنعتی</title>
+<style>
+:root{--dark:#23282d;--or:#ff6a13;--bg:#fff;--alt:#eef0f2;--text:#23282d;--muted:#59626b;--line:#cfd4d9;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#181c20;--alt:#20252a;--text:#f2f4f5;--muted:#adb5bd;--line:#3a424a;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Vazirmatn,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.9;overflow-wrap:anywhere}
+a{color:inherit;text-decoration:none}
+.w{width:min(1120px,100% - 32px);margin-inline:auto}
+header{position:sticky;top:0;z-index:9;background:var(--dark);color:#fff;border-bottom:3px solid var(--or)}
+header .w{display:flex;justify-content:space-between;align-items:center;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;gap:8px;align-items:center;font-weight:700;font-size:1.2rem}
+nav{display:flex;gap:18px;font-size:.9rem}
+nav a:hover{color:var(--or)}
+#menu{display:none}
+.btn,button{font:inherit;cursor:pointer;border:2px solid var(--or);background:var(--or);color:#17191c;font-weight:700;padding:8px 18px;border-radius:3px;display:inline-block}
+.ghost{background:transparent;color:inherit}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.hero{background:var(--dark) linear-gradient(#ffffff0d 1px,transparent 1px) 0 0/32px 32px;color:#fff;padding:56px 0}
+.hero .w,.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:36px;align-items:center}
+h1{font-size:clamp(1.8rem,5vw,3.1rem);line-height:1.5}
+h2{font-size:clamp(1.4rem,3.5vw,2rem);margin-bottom:20px;border-inline-start:8px solid var(--or);padding-inline-start:12px;line-height:1.5}
+h3{font-size:1.05rem}
+.hero p{margin:14px 0 24px;color:#d5d9dd;max-width:52ch}
+.acts{display:flex;gap:12px;flex-wrap:wrap}
+svg{max-width:100%}
+.hero svg{width:100%;max-width:420px;justify-self:center}
+section{padding:56px 0}
+.alt{background:var(--alt)}
+p.sub{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--dark);padding:20px;min-width:0}
+.card p{color:var(--muted);font-size:.92rem}
+.card svg{width:48px;height:48px;color:var(--or)}
+.cats a{background:var(--dark);color:#fff;padding:22px;border-bottom:5px solid var(--or)}
+.cats svg{width:56px;height:56px;color:var(--or);display:block}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.tools input{flex:1 1 100%}
+input,select,textarea{font:inherit;width:100%;min-width:0;padding:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:3px}
+.chip{background:transparent;color:var(--text);border-color:var(--line)}
+.chip[aria-pressed=true]{background:var(--or);border-color:var(--or);color:#17191c}
+.prod{display:flex;flex-direction:column;gap:8px}
+.prod button{margin-top:auto}
+ol{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;counter-reset:s}
+ol li{counter-increment:s;border-top:3px solid var(--line);padding-top:12px}
+ol li::before{content:counter(s,persian);display:grid;place-items:center;width:40px;height:40px;background:var(--or);color:#17191c;font-weight:700;margin-bottom:8px}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--muted);padding-top:8px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.full{grid-column:1/-1}
+.err{color:#e0362c;font-size:.85rem;display:block;min-height:1.4em}
+[aria-invalid=true]{border-color:#e0362c}
+#ok{border:2px solid #2e9e5b;padding:16px;margin-top:16px}
+footer{background:var(--dark);color:#d5d9dd;text-align:center;padding:28px 0;border-top:8px solid var(--or)}
+@media(max-width:860px){
+#menu{display:block;padding:4px 14px}
+nav{display:none;width:100%;flex-direction:column;padding-bottom:14px}
+nav.open{display:flex}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+body,button,input,select,textarea{font-family:Vazirmatn,"Segoe UI",Tahoma,sans-serif}
+body{line-height:1.95}
+h1,h2,h3{font-family:Vazirmatn,"Segoe UI",Tahoma,sans-serif;font-weight:800;letter-spacing:-.01em;line-height:1.5}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="logo" href="#top"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path fill="#ff6a13" d="M16 1l13 7.5v15L16 31 3 23.5v-15z"/><circle cx="16" cy="16" r="6" fill="#23282d"/></svg>پولادتأمین</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">منو</button>
+<nav id="nav"><a href="#about">معرفی</a><a href="#services">خدمات</a><a href="#cats">دسته‌ها</a><a href="#catalog">کاتالوگ</a><a href="#steps">مراحل همکاری</a><a href="#why">مزیت‌ها</a><a href="#faq">سوالات</a><a href="#quote">پیش‌فاکتور</a></nav>
+</div></header>
+<main id="top">
+<div class="hero"><div class="w">
+<div>
+<h1>تجهیزات صنعتی، دقیقاً مطابق مشخصات خط تولید شما</h1>
+<p>از شیرآلات و یاتاقان تا ابزار دقیق و ایمنی؛ فهرست نیازتان را بفرستید تا پیشنهاد فنی و قیمت آماده شود.</p>
+<div class="acts"><a class="btn" href="#quote">درخواست پیش‌فاکتور</a><a class="btn ghost" href="#catalog">دیدن کاتالوگ</a></div>
+</div>
+<svg viewBox="0 0 400 360" role="img" aria-label="نقشه فنی یک فلنج صنعتی" fill="none" stroke="#fff" stroke-width="2">
+<circle cx="200" cy="170" r="140"/><circle cx="200" cy="170" r="108" stroke="#ff6a13" stroke-dasharray="10 7"/><circle cx="200" cy="170" r="66" stroke-width="14" stroke="#59626b"/><circle cx="200" cy="170" r="48"/>
+<g stroke="#ff6a13" stroke-width="5"><circle cx="200" cy="62" r="13"/><circle cx="200" cy="278" r="13"/><circle cx="92" cy="170" r="13"/><circle cx="308" cy="170" r="13"/><circle cx="124" cy="94" r="13"/><circle cx="276" cy="94" r="13"/><circle cx="124" cy="246" r="13"/><circle cx="276" cy="246" r="13"/></g>
+<path stroke-width="1" d="M200 10V330M40 170H360M60 310V350M340 310V350M60 340H340M70 334L60 340L70 346M330 334L340 340L330 346"/>
+</svg>
+</div></div>
+
+<section id="about"><div class="w two">
+<div><h2>معرفی شرکت</h2><p>پولادتأمین یک شرکت فرضی در حوزه تأمین تجهیزات برای کارگاه‌ها و کارخانه‌هاست. رویکرد ما ساده است: اول مشخصات فنی را دقیق می‌کنیم، بعد گزینه‌ها را با توضیح تفاوت‌ها پیشنهاد می‌دهیم.</p></div>
+<div class="card"><h3>برای چه کسانی؟</h3><p>واحدهای نگهداری و تعمیرات، کارشناسان خرید، پیمانکاران تأسیسات و کارگاه‌های تولیدی.</p></div>
+</div></section>
+
+<section id="services" class="alt"><div class="w"><h2>خدمات</h2><div class="grid">
+<article class="card"><h3>تأمین اقلام</h3><p>تهیه قطعات تکی یا فهرست کامل خرید بر اساس مشخصات شما.</p></article>
+<article class="card"><h3>مشاوره فنی انتخاب</h3><p>بررسی جنس، سایز، فشار کاری و سازگاری پیش از سفارش.</p></article>
+<article class="card"><h3>پیشنهاد معادل</h3><p>معرفی جایگزین برای قطعه کمیاب، با ذکر تفاوت‌های فنی.</p></article>
+<article class="card"><h3>هماهنگی ارسال</h3><p>بسته‌بندی متناسب با قطعه و برنامه‌ریزی تحویل.</p></article>
+</div></div></section>
+
+<section id="cats"><div class="w"><h2>دسته‌بندی محصولات</h2><p class="sub">با انتخاب هر دسته، کاتالوگ فیلتر می‌شود.</p><div class="grid cats" id="catCards"></div></div></section>
+
+<section id="catalog" class="alt"><div class="w"><h2>کاتالوگ محصولات</h2>
+<div class="tools"><input id="q" type="search" placeholder="جستجوی نام یا مشخصه، مثلاً «استیل»" aria-label="جستجو در کاتالوگ"><div class="tools" id="chips"></div></div>
+<p class="sub" id="count" aria-live="polite"></p><div class="grid" id="list"></div>
+</div></section>
+
+<section id="steps"><div class="w"><h2>مراحل همکاری</h2><ol>
+<li><h3>ثبت درخواست</h3><p>اقلام، تعداد و مشخصات را در فرم بنویسید.</p></li>
+<li><h3>بررسی فنی</h3><p>ابهام‌ها پیش از قیمت‌گذاری روشن می‌شود.</p></li>
+<li><h3>پیش‌فاکتور</h3><p>قیمت، زمان تحویل و شرایط اعلام می‌شود.</p></li>
+<li><h3>تأیید و تحویل</h3><p>پس از تأیید شما، تأمین و ارسال انجام می‌شود.</p></li>
+</ol></div></section>
+
+<section id="why" class="alt"><div class="w"><h2>مزیت‌های همکاری</h2><div class="grid">
+<div class="card"><h3>پیشنهاد شفاف</h3><p>مشخصات و شرایط هر قلم جداگانه نوشته می‌شود.</p></div>
+<div class="card"><h3>یک مسیر برای چند دسته</h3><p>خرید اقلام متنوع با یک درخواست پیگیری می‌شود.</p></div>
+<div class="card"><h3>تطبیق پیش از خرید</h3><p>سایز و جنس قبل از سفارش با نیاز شما مقایسه می‌شود.</p></div>
+</div></div></section>
+
+<section id="faq"><div class="w"><h2>سوالات متداول</h2>
+<details><summary>پیش‌فاکتور چه اطلاعاتی لازم دارد؟</summary><p>نام کالا، تعداد و هر مشخصه‌ای مثل سایز، جنس یا شماره فنی.</p></details>
+<details><summary>قطعه‌ای که در کاتالوگ نیست قابل درخواست است؟</summary><p>بله، آن را در توضیحات فرم بنویسید.</p></details>
+<details><summary>چرا قیمت‌ها در سایت نیست؟</summary><p>قیمت به مشخصات، تعداد و زمان سفارش بستگی دارد و در پیش‌فاکتور اعلام می‌شود.</p></details>
+<details><summary>آیا ثبت فرم تعهد خرید ایجاد می‌کند؟</summary><p>خیر. این فرم فقط نمونه نمایشی است و اطلاعاتی ارسال نمی‌کند.</p></details>
+</div></section>
+
+<section id="quote" class="alt"><div class="w"><h2>درخواست پیش‌فاکتور</h2>
+<form id="form" novalidate>
+<label>نام و نام خانوادگی *<input name="name" autocomplete="name"><span class="err"></span></label>
+<label>نام شرکت (اختیاری)<input name="company"><span class="err"></span></label>
+<label>شماره موبایل *<input name="phone" type="tel" dir="ltr" placeholder="09123456789"><span class="err"></span></label>
+<label>ایمیل (اختیاری)<input name="email" type="email" dir="ltr"><span class="err"></span></label>
+<label>دسته کالا *<select name="cat"><option value="">انتخاب کنید</option></select><span class="err"></span></label>
+<label>تعداد *<input name="qty" inputmode="numeric"><span class="err"></span></label>
+<label class="full">شرح اقلام و مشخصات *<textarea name="desc" rows="5"></textarea><span class="err"></span></label>
+<div class="full"><button>ثبت درخواست</button></div>
+</form>
+<div id="ok" role="status" tabindex="-1" hidden></div>
+</div></section>
+</main>
+<footer><div class="w">پولادتأمین<br><strong>شرکت فرضی؛ نمونه طراحی</strong></div></footer>
+<script>
+const cats={
+valve:['شیرآلات و اتصالات','<path d="M4 20v16l20-8 20 8V20l-20 8zM24 28V10M14 10h20"/>'],
+power:['انتقال قدرت','<circle cx="24" cy="24" r="17"/><circle cx="24" cy="24" r="8"/><path d="M24 2v5M24 41v5M2 24h5M41 24h5"/>'],
+tool:['ابزار دقیق','<circle cx="24" cy="24" r="19"/><path d="M24 24l10-10M10 30h4M24 8v4M38 30h-4"/>'],
+safe:['ایمنی کار','<path d="M6 34a18 18 0 0136 0zM3 36h42M19 17v-6h10v6"/>']};
+const products=[
+['valve','شیر توپی فلنجی','بدنه استیل، مناسب آب و سیالات سازگار'],['valve','شیر پروانه‌ای','دیسک چدنی، آب‌بند لاستیکی'],['valve','زانو جوشی','فولاد کربنی، زاویه ۹۰ درجه'],
+['power','بلبرینگ شیار عمیق','برای الکتروموتور و پمپ'],['power','تسمه صنعتی V','لاستیک تقویت‌شده'],['power','کوپلینگ انعطاف‌پذیر','جبران ناهم‌محوری جزئی'],
+['tool','گیج فشار','صفحه عقربه‌ای، بدنه استیل'],['tool','ترانسمیتر دما','خروجی ۴ تا ۲۰ میلی‌آمپر'],['tool','کولیس دیجیتال','اندازه‌گیری داخلی، خارجی و عمق'],
+['safe','کلاه ایمنی','پوسته مقاوم با بند قابل تنظیم'],['safe','دستکش ضدبرش','برای کار با ورق و قطعات تیز'],['safe','عینک محافظ','لنز شفاف با پوشش جانبی']];
+const $=s=>document.querySelector(s),form=$('#form'),nav=$('#nav'),menu=$('#menu');
+const icon=k=>`<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">${cats[k][1]}</svg>`;
+let active='all';
+const norm=s=>s.replace(/ي/g,'ی').replace(/ك/g,'ک').replace(/\u200c/g,' ').toLowerCase().trim();
+const latin=s=>s.replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).trim();
+function render(){
+const q=norm($('#q').value);
+const found=products.map((p,i)=>[p,i]).filter(([p])=>(active==='all'||p[0]===active)&&norm(p[1]+' '+p[2]).includes(q));
+$('#list').innerHTML=found.map(([p,i])=>`<article class="card prod">${icon(p[0])}<h3>${p[1]}</h3><p>${p[2]}</p><button data-add="${i}">افزودن به درخواست</button></article>`).join('');
+$('#count').textContent=found.length?`${found.length.toLocaleString('fa-IR')} کالا`:'کالایی پیدا نشد. عبارت دیگری بنویسید یا دسته «همه» را انتخاب کنید.';
+document.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===active));
+}
+$('#chips').innerHTML=['all',...Object.keys(cats)].map(k=>`<button class="chip" data-cat="${k}">${k==='all'?'همه':cats[k][0]}</button>`).join('');
+for(const k in cats){
+$('#catCards').insertAdjacentHTML('beforeend',`<a href="#catalog" data-cat="${k}">${icon(k)}<h3>${cats[k][0]}</h3></a>`);
+form.cat.add(new Option(cats[k][0],k));
+}
+$('#q').addEventListener('input',render);
+document.addEventListener('click',e=>{
+const c=e.target.closest('[data-cat]'),a=e.target.closest('[data-add]');
+if(c){active=c.dataset.cat;$('#q').value='';render()}
+if(a){const p=products[a.dataset.add];form.cat.value=p[0];
+if(!form.desc.value.includes(p[1]))form.desc.value+=(form.desc.value?'\n':'')+p[1];
+a.textContent='به درخواست اضافه شد ✓'}
+});
+function setMenu(o){nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)}
+menu.onclick=()=>setMenu(!nav.classList.contains('open'));
+nav.onclick=e=>{if(e.target.tagName==='A')setMenu(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+const rules={
+name:v=>v.length>=3?'':'نام را کامل بنویسید.',
+phone:v=>/^09\d{9}$/.test(latin(v))?'':'شماره ۱۱ رقمی با ۰۹ وارد کنید.',
+email:v=>!v||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)?'':'ایمیل معتبر نیست.',
+cat:v=>v?'':'یک دسته انتخاب کنید.',
+qty:v=>/^[1-9]\d*$/.test(latin(v))?'':'تعداد را به صورت عدد مثبت بنویسید.',
+desc:v=>v.length>=10?'':'حداقل ۱۰ نویسه توضیح دهید.'};
+function check(n){const el=form.elements[n],m=rules[n](el.value.trim());el.setAttribute('aria-invalid',!!m);el.parentNode.querySelector('.err').textContent=m;return !m}
+form.addEventListener('input',e=>{if(e.target.getAttribute('aria-invalid')==='true')check(e.target.name)});
+form.addEventListener('submit',e=>{
+e.preventDefault();$('#ok').hidden=true;
+const bad=Object.keys(rules).filter(n=>!check(n));
+if(bad.length){form.elements[bad[0]].focus();return}
+form.reset();$('#ok').textContent='درخواست شما با موفقیت ثبت شد (نمایشی). این نمونه طراحی است و هیچ اطلاعاتی ارسال یا ذخیره نشد.';$('#ok').hidden=false;$('#ok').focus();
+});
+render();
+</script>
+</body>
+</html>
